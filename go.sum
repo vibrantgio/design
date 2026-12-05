@@ -43,6 +43,8 @@ github.com/vibrantgio/components v1.7.2-0.20261125142632-2c73e6e2437d h1:drjx0+5
 github.com/vibrantgio/components v1.7.2-0.20261125142632-2c73e6e2437d/go.mod h1:P7sTf4zkFIUDipCb5sDoK1ARS+AjGuZCbOP+lWd3QX8=
 github.com/vibrantgio/components v1.7.2-0.20261125150829-ed5a5155227f h1:Dcqm4V0jRNfkKcTQ2AzdwUH3rJrjPLQCoyx3QNIEdTM=
 github.com/vibrantgio/components v1.7.2-0.20261125150829-ed5a5155227f/go.mod h1:P7sTf4zkFIUDipCb5sDoK1ARS+AjGuZCbOP+lWd3QX8=
+github.com/vibrantgio/components v1.7.2-0.20261205163050-1962503f5416 h1:C3H3DqFQ+yY+KlxBCZNqkqy1YIhDl69N/9zM9eXe8cs=
+github.com/vibrantgio/components v1.7.2-0.20261205163050-1962503f5416/go.mod h1:YfyNXu/jLmW/tpAXLh1XB7/4XLIW6xNjuzXdWltmjuw=
 github.com/vibrantgio/effects v0.5.1 h1:RjD69J7lGQvQNTw6s2eycZ5DjiRzRyMwroAL11pa7sI=
 github.com/vibrantgio/effects v0.5.1/go.mod h1:OjZEPtkpg7eEk6bhyi2U7azi3szweYIOVJdNdsmuIMA=
 github.com/vibrantgio/effects v0.5.2-0.20261124175118-ab522e35148b h1:+wkcinZjy3RD6kYC1XskLIEIXMYw4vlpzvPGIGgrPJs=
@@ -59,6 +61,8 @@ github.com/vibrantgio/patterns v1.5.2-0.20261124175843-bc8c311bc8ca h1:Z/Rg7N48m
 github.com/vibrantgio/patterns v1.5.2-0.20261124175843-bc8c311bc8ca/go.mod h1:Zu3YTy7BmPaL49x6rAjwhjQCCXZ5FbPCqwVUmOGXiQY=
 github.com/vibrantgio/patterns v1.5.2-0.20261125124039-a13154bf39fc h1:jUIv9p3GX/dGSn/GLgAi5tf4DxdhqTNGzP/fHD4tClE=
 github.com/vibrantgio/patterns v1.5.2-0.20261125124039-a13154bf39fc/go.mod h1:9hZGsb/FSXKakxA0CLPxoiennLjEkfUfbB3Mn6E7gfg=
+github.com/vibrantgio/patterns v1.5.2-0.20261205163645-523a26667b33 h1:+otdDDUEIX7vdZ3DOxQ8LB2fCf2N7QLsxNm1dEQJfno=
+github.com/vibrantgio/patterns v1.5.2-0.20261205163645-523a26667b33/go.mod h1:dbrEfH3bek32pGTDmv6+mcOMwS+xmXw1WafZL4xH2UI=
 github.com/vibrantgio/svg v0.1.3 h1:ogxwxxO6FCxTFtJOhhVZc+dMdzeomcpO0Wpk3UKTHWo=
 github.com/vibrantgio/svg v0.1.3/go.mod h1:H867wFCLH1Lfz+uoklXwtvOTAQgg/7DC0KoZm6nRHUA=
 github.com/vibrantgio/theme v1.6.1 h1:joIjv/jX+a3ZnZGtQKpRxVML5C0o4UVkOZl11IbGrRQ=

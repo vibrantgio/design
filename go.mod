@@ -6,9 +6,9 @@ require (
 	gioui.org v0.10.2
 	github.com/chromedp/cdproto v0.0.0-20250724212937-08a3db8b4327
 	github.com/chromedp/chromedp v0.14.2
-	github.com/vibrantgio/components v1.7.2-0.20261125150829-ed5a5155227f
+	github.com/vibrantgio/components v1.7.2-0.20261205163050-1962503f5416
 	github.com/vibrantgio/font v0.4.6
-	github.com/vibrantgio/patterns v1.5.2-0.20261125124039-a13154bf39fc
+	github.com/vibrantgio/patterns v1.5.2-0.20261205163645-523a26667b33
 	github.com/vibrantgio/theme v1.6.2-0.20261205155504-67987086da14
 )
 
