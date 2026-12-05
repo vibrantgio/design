@@ -65,6 +65,8 @@ github.com/vibrantgio/theme v1.6.1 h1:joIjv/jX+a3ZnZGtQKpRxVML5C0o4UVkOZl11IbGrR
 github.com/vibrantgio/theme v1.6.1/go.mod h1:n+ydVSLC2slaBWPnWJEP3k/qYJadx9qY45WFEb94OeU=
 github.com/vibrantgio/theme v1.6.2-0.20261124175021-22d12bc36c78 h1:Ks0fSjgXJ7v+FoKRuO6IxOukAZ0KrJQ1EBPbua5f/Jc=
 github.com/vibrantgio/theme v1.6.2-0.20261124175021-22d12bc36c78/go.mod h1:n+ydVSLC2slaBWPnWJEP3k/qYJadx9qY45WFEb94OeU=
+github.com/vibrantgio/theme v1.6.2-0.20261205155504-67987086da14 h1:AvM9GNHwyxG0XfZu8lAMieVqe9biIEYnhyzSdNksX3o=
+github.com/vibrantgio/theme v1.6.2-0.20261205155504-67987086da14/go.mod h1:n+ydVSLC2slaBWPnWJEP3k/qYJadx9qY45WFEb94OeU=
 golang.org/x/exp v0.0.0-20260727155853-b88d891fe743 h1:ex206bKw+v3K0dm3andkrIF+ijyQKJG1pLgwQ2PYdQM=
 golang.org/x/exp v0.0.0-20260727155853-b88d891fe743/go.mod h1:EdfpwwqSu+0Li0mzskwHU6FWDV3t9Q+RZDo3QMUtL3Q=
 golang.org/x/exp/shiny v0.0.0-20260727155853-b88d891fe743 h1:rQLtGtwpYzQUyxCqrT3i4lGgvC1Q4G72JTHYncg6AvY=

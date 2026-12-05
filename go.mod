@@ -9,7 +9,7 @@ require (
 	github.com/vibrantgio/components v1.7.2-0.20261125150829-ed5a5155227f
 	github.com/vibrantgio/font v0.4.6
 	github.com/vibrantgio/patterns v1.5.2-0.20261125124039-a13154bf39fc
-	github.com/vibrantgio/theme v1.6.2-0.20261124175021-22d12bc36c78
+	github.com/vibrantgio/theme v1.6.2-0.20261205155504-67987086da14
 )
 
 require (
