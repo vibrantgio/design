@@ -396,7 +396,9 @@ call site, never applied globally.
 
 Besides the rules above: messages cross goroutines through a buffered
 channel, and MVU updates run on the loop's goroutine, not the events
-goroutine. A subscription begins at `Render`, and every `Defer` factory runs
+goroutine. A library stream that the application merges into its loop,
+such as the text size's Settings messages, keeps only its newest value in
+an `mvu/stream` cell. A subscription begins at `Render`, and every `Defer` factory runs
 once. It ends when the window closes (`app.DestroyEvent`); a layer that
 completes or errors does not end it. A UI is restarted by building new
 layers for a new `Render` call.
